@@ -111,7 +111,7 @@ import { AboutUsSection } from './components/AboutUsSection';
 import { EmergencySystem } from './lib/emergencySystem';
 import { ExploreGamesGrid } from './components/ExploreGamesGrid';
 import { MoreLikeThisSection } from './components/MoreLikeThisSection';
-import { MoreLikeThisModal } from './components/MoreLikeThisModal';
+import { MoreLikeThisModal, ConnectedSiteId } from './components/MoreLikeThisModal';
 
 import { telemetryEngine } from './utils/telemetryEngine';
 import { GameEconomy, initGlobalGameEntryListeners } from './utils/gameEconomy';
@@ -274,6 +274,7 @@ export default function App() {
   const [isFriendsModalOpen, setIsFriendsModalOpen] = useState<boolean>(false);
   const [isRankedLadderOpen, setIsRankedLadderOpen] = useState<boolean>(false);
   const [isMoreLikeThisOpen, setIsMoreLikeThisOpen] = useState<boolean>(false);
+  const [selectedMoreLikeThisSite, setSelectedMoreLikeThisSite] = useState<ConnectedSiteId>('void-rider');
   const [isAdminPanelOpen, setIsAdminPanelOpen] = useState<boolean>(false);
   const [isAdminAnalyticsOpen, setIsAdminAnalyticsOpen] = useState<boolean>(false);
   const [isOwnerVerifyOpen, setIsOwnerVerifyOpen] = useState<boolean>(false);
@@ -2557,9 +2558,12 @@ export default function App() {
           onOpenMoreLikeThis={() => setIsMoreLikeThisOpen(true)}
         />
 
-        {/* More Like This: 3D Void Rider Connected Second Website Showcase */}
+        {/* More Like This: Connected Studio Websites Showcase */}
         <MoreLikeThisSection
-          onOpenPreviewModal={() => setIsMoreLikeThisOpen(true)}
+          onOpenPreviewModal={(siteId) => {
+            setSelectedMoreLikeThisSite(siteId || 'void-rider');
+            setIsMoreLikeThisOpen(true);
+          }}
         />
 
         {/* Global Leaderboard & Recent Match History */}
@@ -3344,10 +3348,11 @@ export default function App() {
         }}
       />
 
-      {/* More Like This: 3D Void Rider Interactive Modal */}
+      {/* More Like This: Connected Websites Interactive Modal */}
       <MoreLikeThisModal
         isOpen={isMoreLikeThisOpen}
         onClose={() => setIsMoreLikeThisOpen(false)}
+        initialSite={selectedMoreLikeThisSite}
       />
 
       {/* Emergency Mode Lockdown Screen Freeze UI */}

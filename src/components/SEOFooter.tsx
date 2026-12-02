@@ -52,8 +52,8 @@ export const SEOFooter: React.FC<SEOFooterProps> = ({
 
   const faqs = [
     {
-      q: 'What is 3D Void Rider and how is it connected to Duo Chess?',
-      a: '3D Void Rider (https://3d-void-rider.ai.studio) is our official connected sister website — a high-speed 3D sci-fi void racer built with Three.js WebGL. You can launch or preview it anytime via the "More Like This" menu!',
+      q: 'What other games are connected to Duo Chess in the More Like This section?',
+      a: 'We feature two official sister websites: 3D Void Rider (https://3d-void-rider.ai.studio) — a high-speed 3D sci-fi void racer — and Last Sanctuary: Ultimate Survival World (https://last-sanctuary-ultimate-survival-world.ai.studio) — an open-world base-building and tactical survival adventure!',
     },
     {
       q: 'How do I start playing games on Duo Chess?',
@@ -274,10 +274,10 @@ export const SEOFooter: React.FC<SEOFooterProps> = ({
                 }
               }}
               className="hover:text-cyan-200 transition font-black text-cyan-400 flex items-center gap-1 cursor-pointer"
-              title="Visit Second Website: https://3d-void-rider.ai.studio"
+              title="Visit Connected Websites: 3D Void Rider & Last Sanctuary"
             >
               <span>🚀</span>
-              <span>More Like This (3D Void Rider)</span>
+              <span>More Like This (Void Rider &amp; Last Sanctuary)</span>
             </button>
             <span className="text-slate-700">•</span>
             <button

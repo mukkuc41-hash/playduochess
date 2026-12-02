@@ -470,12 +470,12 @@ export const GameHeader: React.FC<GameHeaderProps> = ({
                   else window.open('https://3d-void-rider.ai.studio', '_blank', 'noopener,noreferrer');
                 }
               }}
-              className="px-2 py-1.5 rounded-xl bg-gradient-to-r from-cyan-600 to-fuchsia-600 text-white font-black text-[11px] flex items-center gap-1 shadow-md border border-cyan-400/40"
-              title="More Like This: 3D Void Rider"
+              className="px-2 py-1.5 rounded-xl bg-gradient-to-r from-cyan-600 to-emerald-600 text-white font-black text-[11px] flex items-center gap-1 shadow-md border border-cyan-400/40"
+              title="More Like This: 3D Void Rider & Last Sanctuary"
               id="header-mobile-more-like-this"
             >
               <span>🚀</span>
-              <span>3D</span>
+              <span>+2</span>
             </button>
           </div>
         </div>
@@ -510,11 +510,11 @@ export const GameHeader: React.FC<GameHeaderProps> = ({
             }}
             className="px-4 py-2 rounded-xl bg-gradient-to-r from-cyan-600 via-blue-600 to-fuchsia-600 hover:from-cyan-500 hover:to-fuchsia-500 text-white font-black text-xs sm:text-sm tracking-wider uppercase flex items-center gap-2 shadow-[0_0_20px_rgba(6,182,212,0.4)] border border-cyan-300/50 active:scale-95 transition cursor-pointer group"
             id="header-desktop-more-like-this-btn"
-            title="More Like This: Connect to 3D Void Rider (2nd Website)"
+            title="More Like This: 3D Void Rider & Last Sanctuary Survival World"
           >
             <Rocket className="w-4 h-4 text-cyan-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" />
             <span>MORE LIKE THIS</span>
-            <span className="text-[9px] font-mono font-black bg-cyan-400 text-slate-950 px-1.5 py-0.2 rounded">3D</span>
+            <span className="text-[9px] font-mono font-black bg-cyan-400 text-slate-950 px-1.5 py-0.2 rounded">2 SITES</span>
           </button>
         </div>
 
@@ -909,10 +909,10 @@ export const GameHeader: React.FC<GameHeaderProps> = ({
                     <Rocket className="w-4 h-4 text-cyan-400 animate-pulse" />
                     <div className="flex-1">
                       <div className="flex items-center justify-between">
-                        <span className="text-cyan-200">More Like This: 3D Void Rider</span>
-                        <span className="text-[9px] bg-cyan-500/20 text-cyan-300 px-1.5 py-0.2 rounded font-mono font-black">2ND SITE</span>
+                        <span className="text-cyan-200">More Like This: Sister Games</span>
+                        <span className="text-[9px] bg-cyan-500/20 text-cyan-300 px-1.5 py-0.2 rounded font-mono font-black">2 SITES</span>
                       </div>
-                      <div className="text-[10px] text-slate-400 font-normal">High-speed 3D sci-fi runner • https://3d-void-rider.ai.studio</div>
+                      <div className="text-[10px] text-slate-400 font-normal">3D Void Rider &amp; Last Sanctuary: Survival World</div>
                     </div>
                   </button>
 
@@ -957,7 +957,7 @@ export const GameHeader: React.FC<GameHeaderProps> = ({
                 }
               }}
               className="p-1.5 rounded-lg text-cyan-400 hover:text-white hover:bg-cyan-950/50 transition relative group"
-              title="More Like This: 3D Void Rider (2nd Website)"
+              title="More Like This: 3D Void Rider & Last Sanctuary Survival World"
               id="header-more-like-this-icon-btn"
             >
               <Rocket className="w-4 h-4 group-hover:-translate-y-0.5 transition-transform" />

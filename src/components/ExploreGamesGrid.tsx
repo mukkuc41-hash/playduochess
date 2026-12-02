@@ -111,12 +111,12 @@ export const ExploreGamesGrid: React.FC<ExploreGamesGridProps> = ({
         })}
       </div>
 
-      {/* More Like This: 3D Void Rider Connected Second Website Showcase Banner */}
+      {/* More Like This: Connected Studio Websites Showcase Banner */}
       <div className="pt-2 border-t border-slate-800/80">
-        <div className="rounded-xl p-3 sm:p-4 bg-gradient-to-r from-cyan-950/60 via-slate-900 to-fuchsia-950/40 border border-cyan-500/30 flex flex-col sm:flex-row items-center justify-between gap-3 text-left">
+        <div className="rounded-xl p-3 sm:p-4 bg-gradient-to-r from-cyan-950/60 via-slate-900 to-emerald-950/50 border border-cyan-500/30 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-3 text-left">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-fuchsia-500 flex items-center justify-center text-xl shrink-0 shadow-md">
-              🚀
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 via-emerald-500 to-amber-500 flex items-center justify-center text-xl shrink-0 shadow-md">
+              🌐
             </div>
             <div>
               <div className="flex items-center gap-2 flex-wrap">
@@ -124,23 +124,40 @@ export const ExploreGamesGrid: React.FC<ExploreGamesGridProps> = ({
                   MORE LIKE THIS
                 </span>
                 <span className="text-xs font-black text-white">
-                  3D Void Rider (Connected 2nd Website)
+                  Connected Sister Games (3D Void Rider &amp; Last Sanctuary)
                 </span>
               </div>
               <p className="text-[11px] text-slate-300 mt-0.5">
-                Explore our sister 3D sci-fi void racer at <span className="text-cyan-300 font-mono font-bold">https://3d-void-rider.ai.studio</span>
+                Jump directly to{' '}
+                <a
+                  href="https://3d-void-rider.ai.studio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-cyan-300 hover:text-cyan-200 font-mono font-bold underline"
+                >
+                  3d-void-rider.ai.studio
+                </a>{' '}
+                or{' '}
+                <a
+                  href="https://last-sanctuary-ultimate-survival-world.ai.studio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-emerald-300 hover:text-emerald-200 font-mono font-bold underline"
+                >
+                  last-sanctuary-ultimate-survival-world.ai.studio
+                </a>
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-2 shrink-0 self-end sm:self-center">
+          <div className="flex items-center gap-2 flex-wrap shrink-0 self-end lg:self-center">
             {onOpenMoreLikeThis && (
               <button
                 type="button"
                 onClick={onOpenMoreLikeThis}
-                className="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-cyan-300 text-xs font-bold border border-slate-700 transition"
+                className="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-cyan-300 text-xs font-bold border border-slate-700 transition cursor-pointer"
               >
-                Learn More
+                Preview All
               </button>
             )}
             <a
@@ -149,7 +166,16 @@ export const ExploreGamesGrid: React.FC<ExploreGamesGridProps> = ({
               rel="noopener noreferrer"
               className="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-bold text-xs flex items-center gap-1.5 shadow-md transition"
             >
-              <span>Play 3D Void Rider</span>
+              <span>🚀 3D Void Rider</span>
+              <ExternalLink className="w-3 h-3" />
+            </a>
+            <a
+              href="https://last-sanctuary-ultimate-survival-world.ai.studio"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-emerald-500 to-amber-600 hover:from-emerald-400 hover:to-amber-500 text-white font-bold text-xs flex items-center gap-1.5 shadow-md transition"
+            >
+              <span>🏕️ Last Sanctuary</span>
               <ExternalLink className="w-3 h-3" />
             </a>
           </div>

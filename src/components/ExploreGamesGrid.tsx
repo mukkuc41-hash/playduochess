@@ -113,9 +113,9 @@ export const ExploreGamesGrid: React.FC<ExploreGamesGridProps> = ({
 
       {/* More Like This: Connected Studio Websites Showcase Banner */}
       <div className="pt-2 border-t border-slate-800/80">
-        <div className="rounded-xl p-3 sm:p-4 bg-gradient-to-r from-cyan-950/60 via-slate-900 to-emerald-950/50 border border-cyan-500/30 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-3 text-left">
+        <div className="rounded-xl p-3 sm:p-4 bg-gradient-to-r from-cyan-950/60 via-slate-900 to-orange-950/50 border border-cyan-500/30 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-3 text-left">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 via-emerald-500 to-amber-500 flex items-center justify-center text-xl shrink-0 shadow-md">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 via-emerald-500 to-orange-500 flex items-center justify-center text-xl shrink-0 shadow-md">
               🌐
             </div>
             <div>
@@ -124,7 +124,7 @@ export const ExploreGamesGrid: React.FC<ExploreGamesGridProps> = ({
                   MORE LIKE THIS
                 </span>
                 <span className="text-xs font-black text-white">
-                  Connected Sister Games (3D Void Rider &amp; Last Sanctuary)
+                  Connected Sister Games (3D Void Rider, Last Sanctuary &amp; Dam Disaster 2)
                 </span>
               </div>
               <p className="text-[11px] text-slate-300 mt-0.5">
@@ -136,8 +136,8 @@ export const ExploreGamesGrid: React.FC<ExploreGamesGridProps> = ({
                   className="text-cyan-300 hover:text-cyan-200 font-mono font-bold underline"
                 >
                   3d-void-rider.ai.studio
-                </a>{' '}
-                or{' '}
+                </a>
+                ,{' '}
                 <a
                   href="https://last-sanctuary-ultimate-survival-world.ai.studio"
                   target="_blank"
@@ -145,6 +145,15 @@ export const ExploreGamesGrid: React.FC<ExploreGamesGridProps> = ({
                   className="text-emerald-300 hover:text-emerald-200 font-mono font-bold underline"
                 >
                   last-sanctuary-ultimate-survival-world.ai.studio
+                </a>
+                , or{' '}
+                <a
+                  href="https://dam-disaster-2.ai.studio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-orange-300 hover:text-sky-300 font-mono font-bold underline"
+                >
+                  dam-disaster-2.ai.studio
                 </a>
               </p>
             </div>
@@ -176,6 +185,15 @@ export const ExploreGamesGrid: React.FC<ExploreGamesGridProps> = ({
               className="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-emerald-500 to-amber-600 hover:from-emerald-400 hover:to-amber-500 text-white font-bold text-xs flex items-center gap-1.5 shadow-md transition"
             >
               <span>🏕️ Last Sanctuary</span>
+              <ExternalLink className="w-3 h-3" />
+            </a>
+            <a
+              href="https://dam-disaster-2.ai.studio"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-sky-500 via-blue-500 to-orange-500 hover:from-sky-400 hover:to-orange-400 text-white font-bold text-xs flex items-center gap-1.5 shadow-md transition"
+            >
+              <span>🌊 Dam Disaster 2</span>
               <ExternalLink className="w-3 h-3" />
             </a>
           </div>

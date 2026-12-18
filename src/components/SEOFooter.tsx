@@ -53,7 +53,7 @@ export const SEOFooter: React.FC<SEOFooterProps> = ({
   const faqs = [
     {
       q: 'What other games are connected to Duo Chess in the More Like This section?',
-      a: 'We feature two official sister websites: 3D Void Rider (https://3d-void-rider.ai.studio) — a high-speed 3D sci-fi void racer — and Last Sanctuary: Ultimate Survival World (https://last-sanctuary-ultimate-survival-world.ai.studio) — an open-world base-building and tactical survival adventure!',
+      a: 'We feature three official sister websites: 3D Void Rider (https://3d-void-rider.ai.studio) — a high-speed 3D sci-fi void racer — Last Sanctuary: Ultimate Survival World (https://last-sanctuary-ultimate-survival-world.ai.studio) — an open-world base-building and tactical survival adventure — and Dam Disaster 2 (https://dam-disaster-2.ai.studio) — a high-stakes hydro-surge disaster survival game!',
     },
     {
       q: 'How do I start playing games on Duo Chess?',
@@ -274,10 +274,10 @@ export const SEOFooter: React.FC<SEOFooterProps> = ({
                 }
               }}
               className="hover:text-cyan-200 transition font-black text-cyan-400 flex items-center gap-1 cursor-pointer"
-              title="Visit Connected Websites: 3D Void Rider & Last Sanctuary"
+              title="Visit Connected Websites: 3D Void Rider, Last Sanctuary & Dam Disaster 2"
             >
               <span>🚀</span>
-              <span>More Like This (Void Rider &amp; Last Sanctuary)</span>
+              <span>More Like This (Void Rider, Last Sanctuary &amp; Dam Disaster 2)</span>
             </button>
             <span className="text-slate-700">•</span>
             <button
